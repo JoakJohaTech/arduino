@@ -9,7 +9,7 @@ int bigBasketAlice = 15;
 int littleBasketBob = 17;
 int bigBasketBob = 17;
 
-string fruit = " apples";
+String fruit = " apples";
 
 void setup() {
   // put your setup code here, to run once:

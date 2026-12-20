@@ -8,5 +8,17 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
+  if (quantityApples > quantityBanans) {
+    Serial.println("We've got more apples than bananas.");
+  }
 
+  if (quantityApples < quantityBanans) {
+    Serial.println("We've got less apples than bananas.");
+  }
+
+  if (quantityApples == quantityBanans) {
+    Serial.println("we've got the same amount of apples and bananas.");
+  }
+
+  delay(1000);
 }
